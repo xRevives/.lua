@@ -4695,4 +4695,4 @@ local function __installResolver()
     start()
 end
 __installResolver()
-
+__ghInstall()
